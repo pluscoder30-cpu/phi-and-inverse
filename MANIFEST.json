@@ -1,0 +1,20 @@
+{
+  "name": "Phi & Inverse - Character License Agreement",
+  "version": "1.0",
+  "date": "2026-11-15",
+  "generated_utc": "2026-11-15T19:07:17.084711+00:00",
+  "algorithm": "SHA-256",
+  "reference_image": {
+    "file": "phi-and-inverse.jpg",
+    "bytes": 133413,
+    "sha256": "34b0385de93ba493d7e93241ecd103c7ba36e62fe201cdfdac19b9044ad2d305",
+    "modified_utc": "2026-11-15T18:58:40.638333+00:00"
+  },
+  "agreement": {
+    "file": "LICENSE-PHI-AND-INVERSE.md",
+    "bytes": 74007,
+    "sha256": "0c5a7788d00b65d13df397524cfdfafa6b21633dfa12477f3d5b441f6095bed5",
+    "modified_utc": "2026-11-15T19:07:04.567568+00:00"
+  },
+  "note": "The SHA-256 hashes above are cryptographic locks. GitHub commit history provides a second, independent timestamp. Verify with: certutil -hashfile <file> SHA256  (Windows)  or  sha256sum <file>  (Linux/macOS)."
+}
